@@ -1,0 +1,19 @@
+username=admin
+password=12345
+token=ABCD-1234-XYZ
+
+port=80
+port==443
+host localhost
+timeout=30s
+
+enable_ssl=true
+enable_ssl=maybe
+
+path=/var/www/html
+path=/var//www/html
+
+=missingkey
+missingvalue=
+random text without format
+user:name:root
